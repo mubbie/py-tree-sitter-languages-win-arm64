@@ -28,9 +28,15 @@ This fork builds wheels for:
 Install
 =======
 
-::
+Download a matching wheel from the artifacts of a successful
+`release workflow run <https://github.com/mubbie/py-tree-sitter-languages-win-arm64/actions/workflows/release.yml>`_.
+Extract the wheelhouse ZIP and install the wheel for your Python version
+and architecture. For example, for CPython 3.12 on Windows ARM64::
 
-   pip install tree_sitter_languages_win_arm64
+   python -m pip install ./tree_sitter_languages_win_arm64-1.10.2-cp312-cp312-win_arm64.whl
+
+Artifacts expire. If none are available, a maintainer can run the workflow
+manually to rebuild them. Manual runs do not publish to PyPI.
 
 Source installs are not supported. To see how the binary wheels are built, look
 at:
